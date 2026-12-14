@@ -1,0 +1,9 @@
+{
+  "name": "architectural-director",
+  "version": "0.1.0",
+  "description": "Evidence-first architectural filmmaking with durable single-job state and human pilot gates",
+  "author": {"name": "Architectural Director contributors"},
+  "license": "MIT",
+  "keywords": ["architecture", "filmmaking", "cowork"],
+  "skills": ["./skill/"]
+}

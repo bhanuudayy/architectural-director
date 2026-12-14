@@ -1,0 +1,27 @@
+{
+  "manifest": "local structural validation passed; official CLI separately recorded",
+  "skills": [
+    "architectural-director",
+    "failure-recovery",
+    "video-generation",
+    "quality-control"
+  ],
+  "agents": [
+    "head-director",
+    "continuity-supervisor",
+    "independent-approver",
+    "scene-worker"
+  ],
+  "skill": {
+    "path": "architectural-director-skill.zip",
+    "sha256": "f4f263b9cd83b6f70745a0d231b496572d60de7bf6fb9e0a7a2e421728c86fda"
+  },
+  "plugin": {
+    "path": "architectural-director.plugin",
+    "sha256": "080555ab902b6d0c7de6d7786041d421f6e18444aef39cf9ba4399c50775551d"
+  },
+  "plugin_zip": {
+    "path": "architectural-director-plugin.zip",
+    "sha256": "080555ab902b6d0c7de6d7786041d421f6e18444aef39cf9ba4399c50775551d"
+  }
+}

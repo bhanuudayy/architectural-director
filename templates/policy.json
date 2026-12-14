@@ -1,0 +1,1 @@
+{"operator":"ACTUAL_PERSON","rationale":"After calibrated pilots","workers":3,"max_creative_attempts":5,"max_technical_retries":3,"poll_warn_minutes":15,"poll_stall_minutes":60,"poll_stop_minutes":120}

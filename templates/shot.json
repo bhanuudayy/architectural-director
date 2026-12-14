@@ -1,0 +1,33 @@
+{
+  "id": "SHOT_ID",
+  "position": 0,
+  "room": "Replace from actual evidence",
+  "purpose": "Replace from direction",
+  "duration": 5,
+  "transition": "hard_cut",
+  "movement": "Replace with supported move",
+  "composition": "Existing supported view",
+  "lens": "Evidence-supported lens intent",
+  "invariants": [
+    "Confirmed fixed geometry"
+  ],
+  "references": [
+    {
+      "id": "START_ASSET_ID",
+      "role": "start"
+    },
+    {
+      "id": "END_ASSET_ID",
+      "role": "end"
+    }
+  ],
+  "confidence": "unknown",
+  "lighting": "From visual bible",
+  "materials": "From architectural bible",
+  "dependencies": [],
+  "acceptance": [
+    "No structural changes"
+  ],
+  "history": [],
+  "pilot": "simple"
+}

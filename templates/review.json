@@ -1,0 +1,13 @@
+{
+ "schema_version":1, "candidate_hash":"FROM_REVIEW_CONTEXT", "context_hash":"FROM_REVIEW_CONTEXT",
+ "reviewer_role":"independent_approver", "reviewer_id":"ACTUAL_REVIEWER",
+ "independence":"procedural_blind", "rubric_version":"1.0", "reference_ids":["ACTUAL_ID"],
+ "sampling_coverage":[0,0], "viewed_images":[],
+ "scores":{"geometry":null,"start":null,"end":null,"temporal":null,"camera":null,"material_lighting":null,"cinematic":null},
+ "confidence":"unknown",
+ "hard_gates":{"openings":"unknown","structure":"unknown","layout":"unknown","morphing":"unknown","endpoints":"unknown","camera":"unknown","flicker":"unknown","integrity":"unknown"},
+ "findings":[], "verdict":"needs_human", "corrective_suggestions":[], "limitations":["Review not performed"],
+ "technical_flags_addressed":false, "evidence_sufficient":false,
+ "endpoint_comparison":{"start":"Unknown until actual image inspection","end":"Unknown until actual image inspection"},
+ "motion_review":"Unknown until ordered-frame inspection"
+}

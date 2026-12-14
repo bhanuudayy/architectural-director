@@ -1,0 +1,37 @@
+{
+  "account_scope": "REPLACE_WITH_OBSERVED_WORKSPACE",
+  "checked_at": "REPLACE_WITH_UTC_ISO_TIMESTAMP",
+  "observed_by": "REPLACE_WITH_HEAD",
+  "model_display": "Seedance 2.5",
+  "model_id": "REPLACE_WITH_OBSERVED_ID",
+  "settings_options": {
+    "REPLACE_WITH_ACTUAL_FIELD": [
+      "REPLACE_WITH_OBSERVED_OPTIONS"
+    ]
+  },
+  "reference_modes": [
+    "REPLACE_WITH_OBSERVED_MODE"
+  ],
+  "max_references": 0,
+  "submit_tool": "REPLACE_WITH_OBSERVED_TOOL",
+  "status_tool": null,
+  "retrieval_tool": null,
+  "billing": "credits",
+  "source": "authenticated_connector",
+  "reference_contracts": {
+    "REPLACE_WITH_OBSERVED_MODE": {
+      "roles": {
+        "start": [
+          "REPLACE_WITH_OBSERVED_BINDING"
+        ]
+      },
+      "required_roles": [
+        "start"
+      ]
+    }
+  },
+  "duration_contract": {
+    "setting": "REPLACE_WITH_ACTUAL_DURATION_FIELD",
+    "fixed_seconds": null
+  }
+}

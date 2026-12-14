@@ -1,0 +1,8 @@
+{
+ "model_id":"DISCOVERED_ID", "account_scope":"OBSERVED_WORKSPACE", "prompt":"Concrete move and architecture locks",
+ "settings":{"ACTUAL_SETTING":"OBSERVED_VALUE"}, "reference_mode":"OBSERVED_MODE",
+ "reference_bindings":{"ASSET_ID":"SUPPORTED_CONNECTOR_ROLE"},
+ "billing_authorization":{"approved":false,"approved_by":"","rationale":"","timestamp":"",
+  "max_credits":0,"account_scope":"OBSERVED_WORKSPACE","shot_id":"SHOT_ID",
+  "authorization_id":"UNIQUE_OPERATOR_APPROVAL_ID","request_fingerprint":"EXACT_FINGERPRINT_FROM_REQUEST_DRAFT"}
+}

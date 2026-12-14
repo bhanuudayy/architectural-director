@@ -1,0 +1,15 @@
+{
+  "live_connector_verified": false,
+  "provider": "mock only; no requests",
+  "rejection_exercised": "rejected",
+  "result": {
+    "duration": 3.0,
+    "final": "output/assembly_49a3859145724926991f24eef77c0e20/final-master.mp4",
+    "manifest": "output/assembly_49a3859145724926991f24eef77c0e20/manifest.json",
+    "review": "output/assembly_49a3859145724926991f24eef77c0e20/review-master.mp4"
+  },
+  "resume": true,
+  "review": "simulated; no real AI vision or human approval",
+  "synthetic": true,
+  "windows_host_verified": false
+}
