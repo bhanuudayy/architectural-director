@@ -1,6 +1,6 @@
 ---
 name: architectural-director
-description: Direct evidence-based architectural films from existing assets in Claude Cowork, with a read-only Blender policy, head-only Higgsfield handoff, human pilots, durable single-job queue and independently reviewed takes.
+description: Direct architectural films in Cowork from existing assets with read-only Blender evidence, head-only Higgsfield handoff, a durable single-job queue, human pilots and independent review.
 ---
 
 # Architectural Director

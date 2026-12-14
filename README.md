@@ -11,10 +11,32 @@ Higgsfield documentation describes MCP as credit-billed, including unlimited web
 accounts: explicit per-attempt billing approval is required. See [research](docs/research.md).
 Seedance 2.5 must be exposed by the actual connector; no silent model substitution.
 
+## Share this link with Claude
+
+Paste this into Claude Cowork:
+
+> Help me set up Architectural Director from https://github.com/bhanuudayy/architectural-director. Read START_HERE.md first, download the required release files, and guide me through Windows setup, plugin installation and connecting my own Higgsfield account. Run diagnostics before production. Do not generate footage or spend credits during setup.
+
+Claude can read the [plain-text setup handoff](https://raw.githubusercontent.com/bhanuudayy/architectural-director/main/START_HERE.md)
+without GitHub authentication. [START_HERE.md](START_HERE.md) lists all direct downloads.
+
+| Download | Use |
+|---|---|
+| [Complete source ZIP](https://github.com/bhanuudayy/architectural-director/releases/latest/download/architectural-director-source.zip) | Windows installer, engine, templates, docs and packaged plugin/Skill; recommended starting bundle |
+| [Cowork plugin](https://github.com/bhanuudayy/architectural-director/releases/latest/download/architectural-director.plugin) | Upload using Claude's custom-plugin installation UI |
+| [Standalone Skill ZIP](https://github.com/bhanuudayy/architectural-director/releases/latest/download/architectural-director-skill.zip) | Fallback if plugin installation is unavailable |
+| [Release checksums](https://github.com/bhanuudayy/architectural-director/releases/latest/download/SHA256SUMS.txt) | SHA-256 for the release files |
+
+No GitHub account is required to read or download. A repository link lets Claude
+retrieve instructions/files where web access is available; it does not automatically
+install a plugin, grant laptop folder access, or authorize an account. Claude will
+identify any steps you need to complete in its UI. The user supplies their own
+eligible Claude/Higgsfield accounts and project evidence.
+
 ## Windows quick start
 
-Fork/clone this private repository using your own GitHub access, or download its
-ZIP from Code → Download ZIP and extract it. Open PowerShell in the extracted root:
+Download the complete source ZIP above and extract it, or fork/clone this public
+repository. A live source snapshot is also available from Code → Download ZIP. Open PowerShell in the extracted root:
 
 ```powershell
 .\install.ps1
@@ -84,8 +106,8 @@ Resume a saved project in PowerShell, then have the head reconcile the existing 
 The demo uses clearly synthetic test patterns, mock connector records and simulated
 human attestations; it makes no network calls and proves no real footage quality.
 See [acceptance record](docs/acceptance.md) for performed, mocked and unverified checks.
-Actual Windows installation, Cowork upload/discovery and a real authenticated pilot
-remain operator-run acceptance stages. No paid job is started by diagnostics.
+Windows CI installation passed. Setup on the target laptop, Cowork upload/discovery
+and a real authenticated pilot remain operator-run acceptance stages. No paid job is started by diagnostics.
 
 ## Copyable Cowork launch
 

@@ -121,6 +121,7 @@ def package(repo, output="dist"):
                 plugin[p.relative_to(repo).as_posix()] = p.read_bytes()
     for f in (
         "README.md",
+        "START_HERE.md",
         "COWORK.md",
         "AGENTS.md",
         "LICENSE",
