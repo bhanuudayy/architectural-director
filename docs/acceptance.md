@@ -32,11 +32,25 @@ approvals, visual reviewer results and human attestations in tests/demo are synt
 No live provider calls, credits, API keys, real architectural assets or generation
 are used. Numerical metrics are advisory; tests prove policy/mechanics, not film quality.
 
-## Remote CI
+## Remote CI — passed
 
-Windows and Linux CI with Python 3.11/3.13 is configured. The initial push triggers
-actual runs; observed results will be appended after completion. Windows onboarding
-script is included in the Windows jobs. The friend's HP Victus remains untested.
+[Final CI run](https://github.com/bhanuudayy/architectural-director/actions/runs/49254841883)
+validated code commit `ab09fec9231712a6d0bfaaf7667c3587b9ca861d` on all four jobs:
+Windows and Ubuntu, each with Python 3.11 and 3.13. Each job passed all 66 offline
+regressions, Ruff lint/format, synthetic end-to-end assembly and compilation. Both
+Windows jobs also executed install.ps1 successfully, including dependency checks,
+venv installation, diagnostics and smoke tests. The preceding initial run also passed.
+
+A fresh local Git clone independently completed the synthetic acceptance demo.
+The Skill/plugin archives were CRC-checked; the standalone extracted engine matched
+canonical source and ran doctor, and the extracted plugin passed official CLI
+validation. Distribution rebuilds are deterministic and atomic, including recovery
+from a failed archive write. Final handoff changes after the tested commit affect
+only research/acceptance documentation and regenerated distribution archives.
+
+These are actual Windows runner checks; the friend's HP Victus, Cowork installation,
+shared-folder mapping, native agent execution and authenticated connector are not
+covered by them. Those remain the operator checks below.
 
 ## Separate operator acceptance — not claimed
 

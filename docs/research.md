@@ -39,7 +39,7 @@ cloned and the listed source files inspected at these exact commits.
 | Seedance 2.5 MCP model, upload modes/limits/settings | unverified account contract | discover actual tools/schema and record capabilities JSON |
 | Job IDs, async poll, cancel, retrieval, Retry-After | mock fixture only | use only exposed operations; never assume idempotency |
 | Unlimited MCP generation | not supported by current billing docs | explicit scoped credit approval mandatory |
-| Windows HP Victus hardware and installation | not executed | installer diagnostics + Windows CI and target-host checklist |
+| Windows onboarding and HP Victus hardware | Windows CI installer/tests passed; target laptop untested | follow target-host checklist; see acceptance.md |
 
 MIT was selected for original code to support fork/ZIP reuse and keep installation
 small. External tools retain their own licenses; no Blender or upstream skill code is

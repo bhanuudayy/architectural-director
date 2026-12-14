@@ -18,10 +18,10 @@
   },
   "plugin": {
     "path": "architectural-director.plugin",
-    "sha256": "c745632613b47648c020f78550bc55efd9dfaab8d117043ba9408746a3ba2e55"
+    "sha256": "2bc83c876faba32c977de2e1eebc3fd1bd4d3d60900c97e5b5708f4f802718a2"
   },
   "plugin_zip": {
     "path": "architectural-director-plugin.zip",
-    "sha256": "c745632613b47648c020f78550bc55efd9dfaab8d117043ba9408746a3ba2e55"
+    "sha256": "2bc83c876faba32c977de2e1eebc3fd1bd4d3d60900c97e5b5708f4f802718a2"
   }
 }
