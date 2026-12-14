@@ -1,4 +1,4 @@
-from support import ROOT, unittest
+from support import ROOT, unittest, tempfile, Path
 
 
 class Packaging(unittest.TestCase):
@@ -17,3 +17,16 @@ class Packaging(unittest.TestCase):
                     t = p.read_text()
                     self.assertNotIn("/Users/", t)
                     self.assertNotIn("gho_", t)
+
+    def test_archive_rebuild_is_deterministic_and_atomic(self):
+        from archfilm.packaging import archive
+
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp) / "test.zip"
+            first = archive(path, {"skill/SKILL.md": b"synthetic"})
+            second = archive(path, {"skill/SKILL.md": b"synthetic"})
+            self.assertEqual(first, second)
+            before = path.read_bytes()
+            with self.assertRaises(TypeError):
+                archive(path, {"skill/SKILL.md": object()})
+            self.assertEqual(path.read_bytes(), before)

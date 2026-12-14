@@ -14,14 +14,14 @@
   ],
   "skill": {
     "path": "architectural-director-skill.zip",
-    "sha256": "f4f263b9cd83b6f70745a0d231b496572d60de7bf6fb9e0a7a2e421728c86fda"
+    "sha256": "252a31a7d97101ca2a3671c0b7af2038b3795654f2ca37f712d04ce658c02f5e"
   },
   "plugin": {
     "path": "architectural-director.plugin",
-    "sha256": "080555ab902b6d0c7de6d7786041d421f6e18444aef39cf9ba4399c50775551d"
+    "sha256": "c745632613b47648c020f78550bc55efd9dfaab8d117043ba9408746a3ba2e55"
   },
   "plugin_zip": {
     "path": "architectural-director-plugin.zip",
-    "sha256": "080555ab902b6d0c7de6d7786041d421f6e18444aef39cf9ba4399c50775551d"
+    "sha256": "c745632613b47648c020f78550bc55efd9dfaab8d117043ba9408746a3ba2e55"
   }
 }

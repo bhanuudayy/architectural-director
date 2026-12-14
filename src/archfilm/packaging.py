@@ -2,6 +2,8 @@
 
 import hashlib
 import json
+import os
+import tempfile
 import re
 import zipfile
 from .schemas import require, safe
@@ -55,18 +57,23 @@ def validate(repo):
 
 
 def archive(path, items):
-    require(
-        not path.exists(),
-        "archive exists; remove old generated archive explicitly before rebuilding",
-    )
-    with zipfile.ZipFile(path, "w", zipfile.ZIP_DEFLATED) as z:
-        for name, data in sorted(items.items()):
-            info = zipfile.ZipInfo(name, (2026, 1, 1, 0, 0, 0))
-            info.compress_type = zipfile.ZIP_DEFLATED
-            info.external_attr = 0o100644 << 16
-            z.writestr(info, data)
-    with zipfile.ZipFile(path) as z:
-        require(z.testzip() is None, "archive integrity failure")
+    # These named archives are generated deliverables, never source/production assets.
+    # Stage and verify before replacement so a failed rebuild preserves the last ZIP.
+    fd, temporary = tempfile.mkstemp(prefix=".archive-", dir=path.parent)
+    os.close(fd)
+    try:
+        with zipfile.ZipFile(temporary, "w", zipfile.ZIP_DEFLATED) as z:
+            for name, data in sorted(items.items()):
+                info = zipfile.ZipInfo(name, (2026, 1, 1, 0, 0, 0))
+                info.compress_type = zipfile.ZIP_DEFLATED
+                info.external_attr = 0o100644 << 16
+                z.writestr(info, data)
+        with zipfile.ZipFile(temporary) as z:
+            require(z.testzip() is None, "archive integrity failure")
+        os.replace(temporary, path)
+    finally:
+        if os.path.exists(temporary):
+            os.unlink(temporary)
     return {"path": path.name, "sha256": hashlib.sha256(path.read_bytes()).hexdigest()}
 
 

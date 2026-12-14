@@ -33,9 +33,9 @@ py -3 -m venv .venv
 
 Installer dependency checks are read-only. The application itself uses only the
 standard library. Optional OpenCV is not installed by default. FFmpeg binaries and
-Python/system package licenses remain separate. To rebuild archives, remove only
-the three old dist archives first, then run scripts/package_skill.py. Archives are
-generated from canonical source and checksummed. An existing archive blocks overwrite.
+Python/system package licenses remain separate. To rebuild archives, run scripts/package_skill.py. The three named distribution
+archives are staged, CRC-verified and atomically replaced from canonical source;
+checksums are regenerated. Production assets and projects are never included.
 
 Upload dist/architectural-director.plugin through Claude Customize → Plugins custom
 upload. Use dist/architectural-director-plugin.zip if the host accepts ZIP. For the

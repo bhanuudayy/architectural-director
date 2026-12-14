@@ -5,7 +5,7 @@
 - macOS arm64, CPython 3.11.14; FFmpeg/FFprobe 9.1.
 - Fresh venv with pinned pip 25.3 and setuptools 80.9.0: editable package install and
   installed archfilm doctor passed. No mandatory Python runtime dependencies.
-- 65 offline unittest regressions passed on Python 3.11.14. Coverage includes hashes,
+- 66 offline unittest regressions passed on Python 3.11.14. Coverage includes hashes,
   schema/path/Windows-name safety, actual process lock contention, journal-before-
   snapshot crash recovery, stale revisions, intent ambiguity, queued/running slot,
   terminal failure, billing binding/single-use/expiry, discovered role/duration

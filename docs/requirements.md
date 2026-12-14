@@ -13,7 +13,7 @@
 | Diagnosed recovery and splitting | recovery.py; technical retry separately bounded in provider_state.py |
 | Global continuity and masters | timeline.py, export.py; trims/audio/duration/rights/upscale gates |
 | All requested CLI equivalents | cli.py; cli.md; machine JSON and documented exits |
-| Offline fake-provider acceptance | scripts/fixtures.py, offline_demo.py, 65 tests and Windows/Linux CI |
+| Offline fake-provider acceptance | scripts/fixtures.py, offline_demo.py, 66 tests and Windows/Linux CI |
 | Both distribution forms | packaging.py, scripts/package_skill.py, dist/; same canonical src/archfilm |
 
 The manual/agent provider adapter intentionally has no direct API/network client.
